@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscription · Qualification Eurobot Junior Grand Est 2027 · SciELLES</title>
+<meta name="description" content="Inscris ton équipe à la qualification Eurobot Junior Grand Est, dimanche 11 avril 2027 à BLIIIDA, Metz. Organisée par l'association SciELLES.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff8ec;color:#1b2a4a;font-family:'Bricolage Grotesque',system-ui,sans-serif}
+  a{color:#2f7fe0}
+  input,select,textarea,button{font:inherit;color:inherit}
+  .page{min-height:100vh;padding:28px 16px 64px;position:relative;overflow:hidden}
+  .rond1{position:absolute;right:-90px;top:-90px;width:260px;height:260px;border-radius:50%;background:#ffc93c}
+  .rond2{position:absolute;right:150px;top:40px;width:44px;height:44px;border-radius:50%;background:#ff6f59}
+  .wrap{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:26px;position:relative}
+  .logos{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .logo{height:84px;background:#fff;border-radius:14px;padding:8px;display:flex;align-items:center;justify-content:center}
+  .logo img{max-width:100%;max-height:100%}
+  .pills{display:flex;gap:8px;flex-wrap:wrap}
+  .pill{color:#fff;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
+  h1{margin:0;font-size:clamp(38px,9vw,62px);font-weight:800;line-height:.95;letter-spacing:-.03em}
+  header p{margin:0;font-size:18px;line-height:1.45}
+  form{display:flex;flex-direction:column;gap:22px}
+  fieldset{border:none;margin:0;padding:22px;background:#fff;border-radius:22px;display:flex;flex-direction:column;gap:16px;border-top:8px solid}
+  legend{float:left;padding:0;font-size:24px;font-weight:800}
+  label.champ{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:16px}
+  .champ input,.champ textarea,.champ select{padding:14px 16px;border-radius:12px;border:2px solid #d9d2c3;background:#fffdf8;font-size:17px;min-height:50px;width:100%}
+  .champ textarea{resize:vertical}
+  .champ input:focus,.champ textarea:focus,.champ select:focus{outline:none;border-color:#2f9bff}
+  .jeune{display:grid;grid-template-columns:36px minmax(0,2fr) minmax(70px,.8fr) minmax(0,1.4fr);gap:10px;align-items:end}
+  .jeune .champ{font-size:14px}
+  .jeune .champ input,.jeune .champ select{padding:12px 10px;font-size:16px}
+  .num{width:36px;height:50px;border-radius:12px;background:#ffc93c;display:flex;align-items:center;justify-content:center;font-weight:800}
+  .boutons{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{min-height:48px;padding:0 20px;border-radius:999px;cursor:pointer;font-weight:800}
+  .btn-plus{border:none;background:#2ec27e;color:#fff}
+  .btn-moins{border:2px solid #1b2a4a;background:transparent;font-weight:600}
+  .grille2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+  .photos{display:flex;flex-direction:column;gap:10px;background:#fff4d6;border-radius:16px;padding:16px}
+  .radio{display:flex;gap:12px;align-items:center;font-size:16px;cursor:pointer;min-height:44px}
+  .radio input,.accord input{width:22px;height:22px;flex:none;margin:0;accent-color:#2ec27e}
+  .accord{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.4;cursor:pointer}
+  .erreur{background:#ffe1dc;color:#9a2615;border-radius:14px;padding:14px 16px;font-size:16px}
+  .envoyer{min-height:64px;border:none;border-radius:999px;background:#ff6f59;color:#fff;font-size:22px;font-weight:800;cursor:pointer;box-shadow:0 6px 0 #d94f3a}
+  .envoyer:hover{background:#ff5a41}
+  .envoyer:active{transform:translateY(3px);box-shadow:0 3px 0 #d94f3a}
+  .envoyer:disabled{opacity:.7;cursor:wait}
+  .contact{text-align:center;font-size:15px;color:#4a5470}
+  .merci{background:#fff;border-radius:26px;padding:32px 24px;display:flex;flex-direction:column;gap:16px;border-top:10px solid #2ec27e}
+  .merci strong{font-size:44px;line-height:1;letter-spacing:-.02em}
+  .merci p{margin:0;font-size:18px;line-height:1.45}
+  .piege{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  [hidden]{display:none!important}
+  @media (max-width:560px){
+    .jeune{grid-template-columns:36px 1fr 1fr}
+    .jeune .champ:first-of-type{grid-column:2 / 4}
+    .jeune .num{grid-row:span 2;height:100%}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="rond1"></div><div class="rond2"></div>
+  <div class="wrap">
+    <div class="logos">
+      <div class="logo" style="width:84px"><img src="https://www.eurobot.org/wp-content/uploads/2023/09/cropped-eurobot_round_color-300x300.png" alt="Eurobot"></div>
+      <div class="logo" style="width:140px"><img src="https://www.planete-sciences.org/national/wp-content/uploads/2018/10/Plasci-Website-pic_logo-planetesciences-color.png" alt="Planète Sciences"></div>
+      <div class="logo" style="width:190px"><img src="logo-scielles.png" alt="SciELLES"></div>
+    </div>
+
+    <header style="display:flex;flex-direction:column;gap:14px">
+      <div class="pills">
+        <span class="pill" style="background:#2f9bff">Eurobot Junior 2027</span>
+        <span class="pill" style="background:#ff6f59">Dimanche 11 avril · BLIIIDA, Metz</span>
+      </div>
+      <h1>Inscription à la qualification <span style="color:#ff6f59">Grand</span> <span style="color:#2f9bff">Est</span></h1>
+      <p>Une équipe = jusqu’à 10 jeunes de 8 à 18 ans et un coach adulte. Nous reprenons contact avec chaque équipe après l’envoi.</p>
+    </header>
+
+    <form id="formulaire" novalidate>
+      <div class="piege" aria-hidden="true"><label>Site web <input name="site_web" tabindex="-1" autocomplete="off"></label></div>
+
+      <fieldset style="border-top-color:#ff6f59">
+        <legend>1 · L’équipe</legend>
+        <label class="champ">Nom de l’équipe *
+          <input name="equipe" required maxlength="120">
+        </label>
+      </fieldset>
+
+      <fieldset style="border-top-color:#f2a500">
+        <legend>2 · Les jeunes (<span id="compte">1</span>/10)</legend>
+        <div id="jeunes" style="display:flex;flex-direction:column;gap:16px"></div>
+        <div class="boutons">
+          <button type="button" class="btn btn-plus" id="ajouter">+ Ajouter un jeune</button>
+          <button type="button" class="btn btn-moins" id="retirer" hidden>Retirer le dernier</button>
+        </div>
+      </fieldset>
+
+      <fieldset style="border-top-color:#2ec27e">
+        <legend>3 · L’établissement</legend>
+        <label class="champ">Établissement scolaire ou structure *
+          <input name="etablissement" required placeholder="Collège, école, club…" maxlength="160">
+        </label>
+        <label class="champ">Adresse de l’établissement *
+          <textarea name="adresse" required rows="2" maxlength="300"></textarea>
+        </label>
+      </fieldset>
+
+      <fieldset style="border-top-color:#2f9bff">
+        <legend>4 · Le coach</legend>
+        <label class="champ">Prénom et nom du coach *
+          <input name="coach" required autocomplete="name" maxlength="120">
+        </label>
+        <div class="grille2">
+          <label class="champ">E-mail *
+            <input name="email" type="email" required autocomplete="email" maxlength="160">
+          </label>
+          <label class="champ">Téléphone *
+            <input name="telephone" type="tel" required autocomplete="tel" maxlength="30">
+          </label>
+        </div>
+        <label class="champ">Un mot pour nous ?
+          <textarea name="message" rows="3" maxlength="1500"></textarea>
+        </label>
+        <div class="photos">
+          <span style="font-weight:800;font-size:17px">Photos et vidéos pendant l’événement *</span>
+          <span style="font-size:15px;line-height:1.4">Des photos et vidéos seront prises le jour de la qualification (communication de l’événement, réseaux sociaux, presse).</span>
+          <label class="radio"><input type="radio" name="droit_image" value="Oui, toute l'équipe peut être photographiée" required><span>J’autorise les photos et vidéos de toute l’équipe</span></label>
+          <label class="radio"><input type="radio" name="droit_image" value="Non, pas de photos"><span>Je n’autorise pas les photos et vidéos</span></label>
+          <label class="radio"><input type="radio" name="droit_image" value="Certains jeunes seulement (voir message)"><span>Seulement pour certains jeunes (préciser dans le message)</span></label>
+        </div>
+        <label class="accord"><input type="checkbox" name="accord" value="Oui" required><span>J’ai l’accord des jeunes et de leurs parents pour cette inscription. *</span></label>
+      </fieldset>
+
+      <div class="erreur" id="erreur" hidden></div>
+      <button type="submit" class="envoyer" id="envoyer">Envoyer l’inscription</button>
+      <span class="contact">Une question ? <a href="mailto:contact@scielles.com">contact@scielles.com</a> · 07 51 21 01 00</span>
+    </form>
+
+    <div class="merci" id="merci" hidden>
+      <strong>Merci, équipe <span id="nomEquipe"></span> !</strong>
+      <p>Ton inscription est bien envoyée. Nous te recontactons très vite. Rendez-vous le dimanche 11 avril 2027 à BLIIIDA, Metz.</p>
+      <div><button type="button" class="btn btn-moins" id="autre">Inscrire une autre équipe</button></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var URL_ENVOI = 'https://script.google.com/macros/s/AKfycbx2mchOzmTFnteSyOBdiwKF_ihg_dG3aS3GUfwBNC7GxbXkhcTYTKJ86b427EhXlt8E/exec';
+  var MAX = 10;
+  var NIVEAUX = ['CE2','CM1','CM2','6e','5e','4e','3e','2de','1re','Terminale','Autre'];
+
+  var form = document.getElementById('formulaire');
+  var zone = document.getElementById('jeunes');
+  var btnAjouter = document.getElementById('ajouter');
+  var btnRetirer = document.getElementById('retirer');
+  var erreur = document.getElementById('erreur');
+  var envoyer = document.getElementById('envoyer');
+
+  function ligneJeune(n) {
+    var d = document.createElement('div');
+    d.className = 'jeune';
+    var opts = '<option value="">Choisir</option>' + NIVEAUX.map(function (v) { return '<option>' + v + '</option>'; }).join('');
+    d.innerHTML =
+      '<span class="num">' + n + '</span>' +
+      '<label class="champ">Prénom et nom *<input name="jeune' + n + '_nom" required maxlength="120"></label>' +
+      '<label class="champ">Âge *<input name="jeune' + n + '_age" type="number" min="8" max="18" required inputmode="numeric"></label>' +
+      '<label class="champ">Niveau scolaire *<select name="jeune' + n + '_niveau" required>' + opts + '</select></label>';
+    return d;
+  }
+  function majBoutons() {
+    var n = zone.children.length;
+    document.getElementById('compte').textContent = n;
+    btnAjouter.hidden = n >= MAX;
+    btnRetirer.hidden = n <= 1;
+  }
+  btnAjouter.addEventListener('click', function () {
+    if (zone.children.length < MAX) { zone.appendChild(ligneJeune(zone.children.length + 1)); majBoutons(); }
+  });
+  btnRetirer.addEventListener('click', function () {
+    if (zone.children.length > 1) { zone.removeChild(zone.lastElementChild); majBoutons(); }
+  });
+  zone.appendChild(ligneJeune(1));
+  majBoutons();
+
+  function montrerErreur(t) { erreur.textContent = t; erreur.hidden = false; erreur.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    erreur.hidden = true;
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    var data = {};
+    new FormData(form).forEach(function (v, k) { data[k] = typeof v === 'string' ? v.trim() : v; });
+    data.nb_jeunes = String(zone.children.length);
+
+    envoyer.disabled = true;
+    envoyer.textContent = 'Envoi en cours…';
+    fetch(URL_ENVOI, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(data)
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (!res || !res.ok) throw new Error((res && res.erreur) || 'Erreur');
+        document.getElementById('nomEquipe').textContent = data.equipe;
+        form.hidden = true;
+        document.getElementById('merci').hidden = false;
+        window.scrollTo(0, 0);
+      })
+      .catch(function () {
+        montrerErreur('L’envoi n’a pas fonctionné. Réessaie dans un instant ou écris à contact@scielles.com.');
+      })
+      .then(function () {
+        envoyer.disabled = false;
+        envoyer.textContent = 'Envoyer l’inscription';
+      });
+  });
+
+  document.getElementById('autre').addEventListener('click', function () {
+    form.reset();
+    while (zone.children.length > 1) zone.removeChild(zone.lastElementChild);
+    majBoutons();
+    document.getElementById('merci').hidden = true;
+    form.hidden = false;
+    window.scrollTo(0, 0);
+  });
+})();
+</script>
+</body>
+</html>
